@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Birthday Exhibition — A special collection of moments, memories and legendary artifacts.">
+  <title>The Birthday Exhibition</title>
+  <link rel="preload" href="images/first-photo.jpeg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="bg-music" src="birthday-song.mp3" loop preload="auto"></audio>
+
+  <input type="checkbox" id="entrance-gate" class="entrance-gate" aria-hidden="true">
+
+  <!-- Lightweight background sparkles -->
+  <div class="celebration-layer" aria-hidden="true">
+    <div class="bg-sparkles">
+      <span class="bg-sparkle"></span>
+      <span class="bg-sparkle"></span>
+      <span class="bg-sparkle"></span>
+      <span class="bg-sparkle"></span>
+      <span class="bg-sparkle"></span>
+      <span class="bg-sparkle"></span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 1 — HERO
+       ═══════════════════════════════════════════ -->
+  <header class="hero" id="home">
+    <div class="hero__inner">
+      <span class="hero__badge">Open for one day only</span>
+
+      <h1 class="hero__title">
+        <span class="hero__emoji" aria-hidden="true">🎂</span>
+        Happy 3idmiled
+      </h1>
+
+      <p class="hero__welcome">Welcome to the Birthday Exhibition</p>
+      <p class="hero__subtitle">Azber aw9at maa azber tofla.</p>
+
+      <!-- Interactive golden ticket -->
+      <label for="entrance-gate" class="golden-ticket" aria-label="Tap to validate your entrance ticket">
+        <span class="golden-ticket__hint">ENZEL ALA TICKET!!!</span>
+        <div class="golden-ticket__body">
+          <span class="golden-ticket__notch golden-ticket__notch--left" aria-hidden="true"></span>
+          <span class="golden-ticket__notch golden-ticket__notch--right" aria-hidden="true"></span>
+          <span class="golden-ticket__label">Admit One</span>
+          <span class="golden-ticket__event">Birthday Exhibition</span>
+          <span class="golden-ticket__year">2026</span>
+          <span class="golden-ticket__divider" aria-hidden="true"></span>
+          <span class="golden-ticket__note">VIP Access · All Galleries</span>
+        </div>
+      </label>
+    </div>
+
+    <a href="#exhibit-001" class="scroll-hint scroll-hint--gated" aria-label="Scroll to first exhibit">
+      <span class="scroll-hint__text">Enter the exhibition</span>
+      <span class="scroll-hint__line"></span>
+    </a>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 2 — EXHIBIT #001
+         ═══════════════════════════════════════════ -->
+    <section class="section" id="exhibit-001">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">Exhibit #001</span>
+          <h2 class="section__title">Ti hel el beb</h2>
+        </header>
+
+        <figure class="exhibit-feature">
+          <span class="exhibit-badge exhibit-badge--special">Birthday Special</span>
+          <div class="gold-frame gold-frame--hero gold-frame--radiant">
+            <img
+              src="images/first-photo.jpeg"
+              alt="The moment this collection officially started"
+              fetchpriority="high"
+              decoding="async"
+              width="900"
+              height="675"
+            >
+          </div>
+          <figcaption class="plaque">
+            <span class="plaque__id">Exhibit #001</span>
+            <h3 class="plaque__title">"The Beginning"</h3>
+            <p class="plaque__desc">awl nhar nrak wmahleh chaarek nharetha.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 3 — HALL OF LEGENDARY ARTIFACTS
+         ═══════════════════════════════════════════ -->
+    <section class="section section--alt" id="artifacts">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">Special Collection</span>
+          <h2 class="section__title">Hall of Legendary Artifacts</h2>
+        </header>
+
+        <div class="artifacts">
+          <article class="display-case">
+            <span class="exhibit-badge exhibit-badge--curator">Curator's Choice</span>
+            <div class="display-case__cabinet">
+              <div class="display-case__glass">
+                <img
+                  src="images/cigarette-pack.jpeg"
+                  alt="The First Pack — legendary artifact"
+                  loading="lazy"
+                  decoding="async"
+                  width="420"
+                  height="420"
+                >
+              </div>
+              <div class="display-case__pedestal"></div>
+            </div>
+            <div class="display-case__info">
+              <span class="display-case__label">Artifact A</span>
+              <h3 class="display-case__title">"Azber bakou dokhan"</h3>
+            </div>
+          </article>
+
+          <article class="display-case">
+            <span class="exhibit-badge exhibit-badge--highlight">Exhibition Highlight</span>
+            <div class="display-case__cabinet">
+              <div class="display-case__glass">
+                <img
+                  src="images/lighter.jpeg"
+                  alt="The Legendary Lighter — legendary artifact"
+                  loading="lazy"
+                  decoding="async"
+                  width="420"
+                  height="420"
+                >
+              </div>
+              <div class="display-case__pedestal"></div>
+            </div>
+            <div class="display-case__info">
+              <span class="display-case__label">Artifact B</span>
+              <h3 class="display-case__title">"a9wa brikia"</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 4 — GALLERY OF MEMORIES
+         ═══════════════════════════════════════════ -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">Gallery Wing</span>
+          <h2 class="section__title">Ija Ija nchoufou tswrna!!</h2>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery__card gallery__card--large">
+            <span class="exhibit-badge exhibit-badge--edition">Birthday Edition</span>
+            <div class="gold-frame gold-frame--radiant">
+              <img src="images/memory1.jpeg" alt="Memory 1" loading="lazy" decoding="async" width="640" height="480">
+            </div>
+            <figcaption class="caption-card">
+              <p>"Nharet eli 3raftk Crazyyy ba9iiiik"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--small">
+            <div class="gold-frame">
+              <img src="images/memory2.jpeg" alt="Memory 2" loading="lazy" decoding="async" width="320" height="320">
+            </div>
+            <figcaption class="caption-card">
+              <p>"theni mara nrak mbaad B52"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--medium">
+            <div class="gold-frame">
+              <img src="images/memory3.jpeg" alt="Memory 3" loading="lazy" decoding="async" width="480" height="360">
+            </div>
+            <figcaption class="caption-card">
+              <p>"Aka tha7kaa mahleha"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--small">
+            <div class="gold-frame">
+              <img src="images/memory4.jpeg" alt="Memory 4" loading="lazy" decoding="async" width="320" height="320">
+            </div>
+            <figcaption class="caption-card">
+              <p>"Sawerni wena mafibalich"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--medium">
+            <div class="gold-frame">
+              <img src="images/memory5.jpeg" alt="Memory 5" loading="lazy" decoding="async" width="480" height="360">
+            </div>
+            <figcaption class="caption-card">
+              <p>"hata idik sghayra"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--small">
+            <div class="gold-frame">
+              <img src="images/memory6.jpeg" alt="Memory 6" loading="lazy" decoding="async" width="320" height="320">
+            </div>
+            <figcaption class="caption-card">
+              <p>"tha7ktk mara okhra khaterha zabouraa"</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery__card gallery__card--large">
+            <div class="gold-frame gold-frame--radiant">
+              <img src="images/memory7.jpeg" alt="Memory 7" loading="lazy" decoding="async" width="640" height="480">
+            </div>
+            <figcaption class="caption-card">
+              <p>"hata boustkhaletk mahlehom"</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 5 — BIRTHDAY AWARDS
+         ═══════════════════════════════════════════ -->
+    <section class="section section--alt" id="awards">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__tag">Honors &amp; Recognition</span>
+          <h2 class="section__title">w rbeeeht maaanaaa"bekhlef la3sab"</h2>
+        </header>
+
+        <div class="awards">
+          <article class="award-card">
+            <div class="award-card__trophy" aria-hidden="true">🏆</div>
+            <h3 class="award-card__title">azyen dho7ka Award</h3>
+            <p class="award-card__line"></p>
+          </article>
+
+          <article class="award-card">
+            <div class="award-card__trophy" aria-hidden="true">🏆</div>
+            <h3 class="award-card__title">Akther ensena CRAZYYY Award</h3>
+            <p class="award-card__line"></p>
+          </article>
+
+          <article class="award-card award-card--featured">
+            <div class="award-card__trophy" aria-hidden="true">🏆</div>
+            <h3 class="award-card__title">akther ensen naadi maah w9t mezyen Award</h3>
+            <p class="award-card__line"></p>
+          </article>
+
+          <article class="award-card">
+            <div class="award-card__trophy" aria-hidden="true">🏆</div>
+            <h3 class="award-card__title">Most Photogenic ensena Award</h3>
+            <p class="award-card__line"></p>
+          </article>
+
+          <article class="award-card">
+            <div class="award-card__trophy" aria-hidden="true">🏆</div>
+            <h3 class="award-card__title">so7et el ras Award</h3>
+            <p class="award-card__line"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 6 — FINAL ROOM
+         ═══════════════════════════════════════════ -->
+    <section class="final-room" id="final">
+      <div class="sparkles" aria-hidden="true">
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+      </div>
+
+      <div class="final-room__inner">
+        <h2 class="final-room__title">Happy 3idmiled</h2>
+
+        <!-- CSS birthday cake -->
+        <div class="cake" aria-hidden="true">
+          <div class="cake__candles">
+            <div class="cake__candle"><div class="cake__flame"></div></div>
+            <div class="cake__candle cake__candle--center"><div class="cake__flame"></div></div>
+            <div class="cake__candle"><div class="cake__flame"></div></div>
+          </div>
+          <div class="cake__layer cake__layer--top"></div>
+          <div class="cake__layer cake__layer--mid"></div>
+          <div class="cake__layer cake__layer--base"></div>
+          <div class="cake__plate"></div>
+        </div>
+
+        <div class="final-room__message">
+          <p>Another year completed.</p>
+          <p>Rabi isahelk feli thb alik lkol.</p>
+          <p>w Rabi iba9i setr bent omi bel met bel metr</p>
+          <p>tab9Ach mkarza 3ad khater ena zeda mkayeeez!!</p>
+          <p class="final-room__thanks"></p>
+        </div>
+
+        <figure class="final-room__photo">
+          <div class="gold-frame gold-frame--glow">
+            <img
+              src="images/memory7.jpeg"
+              alt="One of my personal favorites"
+              loading="lazy" decoding="async"
+              width="720"
+              height="540"
+            >
+          </div>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      var audio = document.getElementById("bg-music");
+      audio.volume = 1;
+
+      function startMusic() {
+        if (!audio.paused) return;
+        audio.play().catch(function () {});
+      }
+
+      document.getElementById("entrance-gate").addEventListener("change", startMusic);
+      document.addEventListener("pointerdown", startMusic);
+      document.addEventListener("keydown", startMusic);
+      window.addEventListener("load", startMusic);
+    })();
+  </script>
+</body>
+</html>
